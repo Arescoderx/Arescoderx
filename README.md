@@ -32,7 +32,6 @@ Fora do código, gosto de construir em equipe: liderei o time campeão da **Sum�
 | Projeto | Sobre | Tecnologias |
 | :--- | :--- | :--- |
 | [**AgendaCurso**](https://github.com/Arescoderx/AgendaCurso) | Sistema desktop para gestão de treinamentos: cadastro de funcionários, equipes e setores e alocação de pessoas em treinamentos. | Java · Swing · Maven · MySQL |
-| **Pet Agenda** | Sistema de agendamento para pet shops. **3º lugar no InovaWeek SENAI.** Nova versão em desenvolvimento como API REST. | JavaScript *(original)* · Java + Spring Boot *(nova versão)* |
 | **Sistema EJC** | Sistema de gestão para o EJC da Paróquia Santa Maria Goretti, usado pela equipe da paróquia. | TypeScript |
 | **EXÓDIA** | Robô de sumô campeão da **Sumô Tech Fight 2026**. Liderei a equipe no projeto e na construção. | Robótica |
 
